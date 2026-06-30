@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # codepath
 
 A new Flutter project.
@@ -15,3 +16,7 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# CodePath
+Adaptive Career Coach for Junior Software Developers
+>>>>>>> 8e13f4776a3e0554e6a0086194305151de96a618
